@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "python_ironcad"
-version = "v0.1.21"
+version = "0.1.21"
 description = "A Python module for IronCAD automation and scripting."
 authors = [
     { name = "Nathan Vrieland", email = "nvrieland@ironcad.com" }
@@ -12,14 +12,19 @@ authors = [
 readme = "README.md"
 requires-python = ">=3.10"
 classifiers = [
-    "Programming Language :: Python :: 3"
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
 ]
 dependencies = [
-    "comtypes==1.4.16"
+    "comtypes==1.4.16; sys_platform == 'win32'"
 ]
 
 # Use SPDX license expression and restrict package discovery
 license = { text = "MIT" }
+
+[tool.setuptools]
+license-files = ["LICENSE", "THIRD_PARTY_LICENSES"]
 
 [tool.setuptools.packages.find]
 include = ["python_ironcad*"]
