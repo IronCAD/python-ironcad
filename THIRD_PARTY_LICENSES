@@ -1,5 +1,5 @@
 This project includes code derived from comtypes (https://github.com/enthought/comtypes),
-licensed under the OSI Approved License.
+licensed under the MIT License (reproduced below).
 
 The file python_ironcad/modified_tlbparser.py is a modified version of comtypes/tools/tlbparser.py.
 Modifications were made to fix a bug specific to this project.
