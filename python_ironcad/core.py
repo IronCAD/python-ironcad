@@ -2,6 +2,7 @@ import comtypes
 import winreg
 import comtypes.client
 import ctypes
+from pathlib import PureWindowsPath
 
 IRONCAD_MAX_VERSION = 35
 
@@ -29,7 +30,7 @@ for i in range(IRONCAD_MAX_VERSION, 25, -1):
 if install_dir is None:
     raise Exception("No supported IRONCAD version found")
 
-comtypes.client.GetModule(f"{install_dir}\\bin\\ICApiIronCAD.tlb")
+comtypes.client.GetModule(str(PureWindowsPath(install_dir, "bin", "ICApiIronCAD.tlb")))
 
 import comtypes.gen.ICAPIIRONCADLib as ICAPI
 
