@@ -1,8 +1,8 @@
 This project includes code derived from comtypes (https://github.com/enthought/comtypes),
 licensed under the OSI Approved License.
 
-The file python_ironcad/modified_tlbparser.py is a modified version of comtypes/tools/tlbparser.py.
-Modifications were made to fix a bug specific to this project.
+The file python_ironcad/tlbparser_patch.py adapts code from comtypes/tools/tlbparser.py
+to read every dimension of fixed-size C arrays in type libraries.
 
 Original copyright:
 Copyright (c) 2005-2023 Thomas Heller and contributors
